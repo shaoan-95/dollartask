@@ -139,27 +139,142 @@
 const $=id=>document.getElementById(id);const platformWrap=$('platforms');function filterPlatforms(){let term=$('search').value.trim().toLowerCase(),status=$('elig').value,arr=[...platformWrap.children];arr.sort((a,b)=>$('order').value==='az'?a.dataset.name.localeCompare(b.dataset.name):+a.dataset.priority-+b.dataset.priority);arr.forEach(c=>{let ok=(status==='all'||c.dataset.status===status)&&(!term||c.innerText.toLowerCase().includes(term));c.classList.toggle('hide',!ok);platformWrap.appendChild(c)});$('noPlatforms').style.display=arr.some(c=>!c.classList.contains('hide'))?'none':'block'}['search','elig','order'].forEach(id=>$(id).addEventListener('input',filterPlatforms));filterPlatforms();
 const KEY='dollartask_tasks_v2';let tasks=[];try{tasks=JSON.parse(localStorage.getItem(KEY)||'[]')}catch(e){tasks=[]}const rates={USD:32.5,GBP:41.2,EUR:35.1,TWD:1};function save(){localStorage.setItem(KEY,JSON.stringify(tasks));renderTasks()}function hourly(t){let r=t.currency==='TWD'?1:Number(t.rate||rates[t.currency]||1);return t.pay*r/t.hours}function money(n){return 'NT$'+Math.round(n).toLocaleString('zh-TW')}function renderTasks(){let term=$('taskSearch').value.trim().toLowerCase(),arr=[...tasks];arr=arr.filter(t=>(t.name+' '+t.status).toLowerCase().includes(term));arr.sort((a,b)=>$('taskSort').value==='new'?b.created-a.created:hourly(b)-hourly(a));$('taskList').innerHTML='';$('noTasks').style.display=arr.length?'none':'block';arr.forEach(t=>{let el=document.createElement('div');el.className='task';let left=document.createElement('div'),title=document.createElement('b'),sub=document.createElement('small'),right=document.createElement('div'),pay=document.createElement('div'),rate=document.createElement('small'),del=document.createElement('button');title.textContent=t.name;sub.textContent=`${t.status} · ${t.pay} ${t.currency} · ${t.hours} 小時` ;left.append(title,sub);pay.className='pay';pay.textContent=money(t.pay*(t.currency==='TWD'?1:t.rate));rate.textContent=`約 ${money(hourly(t))}/小時`;del.className='btn danger';del.textContent='刪除';del.onclick=()=>{tasks=tasks.filter(x=>x.id!==t.id);save()};right.append(pay,rate,del);if(t.url){let a=document.createElement('a');a.href=t.url;a.target='_blank';a.rel='noopener';a.className='btn secondary';a.textContent='開啟任務 ↗';right.append(a)}el.append(left,right);$('taskList').append(el)})} $('taskForm').addEventListener('submit',e=>{e.preventDefault();let currency=$('tcurrency').value;let rate=currency==='TWD'?1:Number($('rate').value||rates[currency]);tasks.push({id:Date.now()+Math.random(),created:Date.now(),name:$('tname').value.trim(),pay:Number($('tpay').value),currency,hours:Number($('thours').value),status:$('tstatus').value,url:$('turl').value.trim(),rate});save();e.target.reset();$('rate').value=rate});$('taskSearch').addEventListener('input',renderTasks);$('taskSort').addEventListener('change',renderTasks);renderTasks();
 
-const feedCards=[...document.querySelectorAll('.feedcard')];
-function filterFeed(){
- const q=document.getElementById('feedSearch').value.trim().toLowerCase();
- const elig=document.getElementById('feedEligibility').value;
- const type=document.getElementById('feedType').value;
- const sort=document.getElementById('feedSort').value;
- feedCards.sort((a,b)=>sort==='pay'?Number(b.dataset.pay)-Number(a.dataset.pay):Number(b.dataset.date)-Number(a.dataset.date));
- const box=document.getElementById('feedCards');
- feedCards.forEach(c=>{
-  const okQ=!q||c.dataset.search.includes(q)||c.innerText.toLowerCase().includes(q);
-  const okE=elig==='all'||c.dataset.elig===elig;
-  const okT=type==='all'||c.dataset.type===type;
-  c.classList.toggle('hide',!(okQ&&okE&&okT));
-  box.appendChild(c);
- });
- const n=feedCards.filter(c=>!c.classList.contains('hide')).length;
- document.getElementById('feedEmpty').style.display=n?'none':'block';
- document.getElementById('feedCount').textContent=n;
+
+let feedCards = [...document.querySelectorAll('.feedcard')];
+
+function makeFeedCard(job) {
+  const card = document.createElement('article');
+  card.className = 'card feedcard';
+
+  const typeMap = {
+    'AI 訓練／評估': 'ai',
+    '語言／轉錄': 'lang',
+    '付費研究': 'research'
+  };
+
+  const type = typeMap[job.task_type] || 'ai';
+  const eligibility = String(job.eligibility || '').includes('台灣') ? 'tw' : 'check';
+  const payMatch = String(job.compensation || '').match(/[0-9]+(?:\.[0-9]+)?/);
+
+  card.dataset.elig = eligibility;
+  card.dataset.type = type;
+  card.dataset.pay = payMatch ? Number(payMatch[0]) : 0;
+  card.dataset.date = String(job.last_verified || '').replaceAll('-', '');
+  card.dataset.search = [
+    job.title, job.platform, job.task_type,
+    job.eligibility, job.compensation
+  ].join(' ').toLowerCase();
+
+  const top = document.createElement('div');
+  top.className = 'cardtop';
+
+  const title = document.createElement('h3');
+  title.textContent = job.title || '未命名任務';
+
+  const tag = document.createElement('span');
+  tag.className = 'tag maybe';
+  tag.textContent = job.status === 'open' ? '已確認開放' : '待確認';
+  top.append(title, tag);
+
+  const platform = document.createElement('p');
+  const bold = document.createElement('b');
+  bold.textContent = (job.platform || '平台未提供') + ' · ' + (job.eligibility || '資格待確認');
+  platform.append(bold);
+
+  const meta = document.createElement('div');
+  meta.className = 'meta';
+
+  [
+    ['報酬', job.compensation || '未公開'],
+    ['工作類型', job.task_type || '未分類'],
+    ['資格', job.eligibility || '待確認'],
+    ['最近核對', job.last_verified || '尚未核對']
+  ].forEach(([label, value]) => {
+    const cell = document.createElement('div');
+    const small = document.createElement('small');
+    small.textContent = label;
+    const strong = document.createElement('b');
+    strong.textContent = value;
+    cell.append(small, strong);
+    meta.append(cell);
+  });
+
+  const note = document.createElement('p');
+  note.className = 'fine';
+  note.textContent = '請以原始招募頁確認名額、資格、報酬及是否仍接受申請。';
+
+  const actions = document.createElement('div');
+  actions.className = 'actions';
+
+  const link = document.createElement('a');
+  link.className = 'btn primary';
+  link.href = job.url || '#';
+  link.target = '_blank';
+  link.rel = 'noopener';
+  link.textContent = '查看原始招募 ↗';
+
+  const status = document.createElement('span');
+  status.className = 'status';
+  status.textContent = job.status === 'open' ? '官方已確認開放' : '尚未確認開放';
+
+  actions.append(link, status);
+  card.append(top, platform, meta, note, actions);
+
+  return card;
 }
-['feedSearch','feedEligibility','feedType','feedSort'].forEach(id=>document.getElementById(id).addEventListener('input',filterFeed));
+
+function filterFeed() {
+  const q = document.getElementById('feedSearch').value.trim().toLowerCase();
+  const elig = document.getElementById('feedEligibility').value;
+  const type = document.getElementById('feedType').value;
+  const sort = document.getElementById('feedSort').value;
+
+  feedCards.sort((a, b) =>
+    sort === 'pay'
+      ? Number(b.dataset.pay) - Number(a.dataset.pay)
+      : Number(b.dataset.date) - Number(a.dataset.date)
+  );
+
+  const box = document.getElementById('feedCards');
+
+  feedCards.forEach(card => {
+    const okQ = !q || card.dataset.search.includes(q) || card.innerText.toLowerCase().includes(q);
+    const okE = elig === 'all' || card.dataset.elig === elig;
+    const okT = type === 'all' || card.dataset.type === type;
+
+    card.classList.toggle('hide', !(okQ && okE && okT));
+    box.appendChild(card);
+  });
+
+  const count = feedCards.filter(card => !card.classList.contains('hide')).length;
+  document.getElementById('feedEmpty').style.display = count ? 'none' : 'block';
+  document.getElementById('feedCount').textContent = count;
+}
+
+['feedSearch', 'feedEligibility', 'feedType', 'feedSort']
+  .forEach(id => document.getElementById(id).addEventListener('input', filterFeed));
+
 filterFeed();
+
+fetch('./jobs.json?updated=' + Date.now(), { cache: 'no-store' })
+  .then(response => {
+    if (!response.ok) throw new Error('任務資料讀取失敗');
+    return response.json();
+  })
+  .then(jobs => {
+    if (!Array.isArray(jobs)) throw new Error('任務資料格式錯誤');
+
+    document.getElementById('feedCards').innerHTML = '';
+    feedCards = jobs
+      .filter(job => job && typeof job === 'object')
+      .map(makeFeedCard);
+
+    filterFeed();
+  })
+  .catch(error => {
+    console.warn('DollarTask:', error);
+    filterFeed();
+  });
 
 
 const ps=[...document.querySelectorAll('.platform')];
