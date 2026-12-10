@@ -1,37 +1,68 @@
+
 [
   {
     "id": "prolific-mandarin-ai-4855070101",
     "title": "AI 訓練：簡體中文／普通話評估",
     "platform": "Prolific",
-    "url": "https://job-boards.eu.greenhouse.io/",
+    "url": "https://job-boards.eu.greenhouse.io/prolificacademicltd/jobs/4855070101",
     "task_type": "AI 訓練／評估",
-    "eligibility": "台灣遠端；需確認官方職缺是否仍開放及語言要求",
-    "compensation": "約 US$30／小時",
+    "eligibility": "台灣遠端；需確認語言要求",
+    "compensation": "約 US$30／小時，待複核",
     "last_verified": "2026-12-09",
     "expires_at": null,
     "deadline_verified": false,
     "official_status": "unknown",
     "official_status_verified": false,
     "status": "pending_verification",
-    "countdown": "待確認",
-    "last_checked_at": "2026-12-11T01:28:57.537979+08:00"
+    "countdown": "待確認"
   },
   {
     "id": "newtonx-data-ai-research",
     "title": "企業資料與 AI 決策研究問卷",
     "platform": "NewtonX",
-    "url": "https://joblet.ai/",
+    "url": "https://joblet.ai/jobs/data-and-analytics-leader-paid-online-research-study-remote-bxgppt18hlna?from=%2Fjobs",
     "task_type": "付費研究",
     "eligibility": "台灣；限符合職務與資歷條件者",
-    "compensation": "約 US$40／次",
+    "compensation": "約 US$40／次，待複核",
     "last_verified": "2026-11-12",
     "expires_at": null,
     "deadline_verified": false,
     "official_status": "unknown",
     "official_status_verified": false,
     "status": "pending_verification",
-    "countdown": "待確認",
-    "last_checked_at": "2026-12-11T01:28:57.537979+08:00"
+    "countdown": "待確認"
+  },
+  {
+    "id": "tsmg-taiwan-transcription",
+    "title": "繁體中文（台灣）音訊轉錄專員",
+    "platform": "TSMG",
+    "url": "https://humanswanted.io/jobs/audio-transcription-specialist-chinese-traditional-taiwan-at-tsmg-489027c181cc",
+    "task_type": "語言／轉錄",
+    "eligibility": "台灣遠端；繁體中文",
+    "compensation": "未公開",
+    "last_verified": "2026-12-07",
+    "expires_at": null,
+    "deadline_verified": false,
+    "official_status": "unknown",
+    "official_status_verified": false,
+    "status": "pending_verification",
+    "countdown": "待確認"
+  },
+  {
+    "id": "rws-taiwan-search-evaluator",
+    "title": "搜尋引擎評估員－繁體中文（台灣）",
+    "platform": "RWS TrainAI",
+    "url": "https://humanswanted.io/jobs/search-engine-evaluator-chinese-traditional-taiwan-at-rws-trainai-c1357549bdd3",
+    "task_type": "AI 訓練／評估",
+    "eligibility": "台灣；繁體中文",
+    "compensation": "未公開",
+    "last_verified": "2026-12-09",
+    "expires_at": null,
+    "deadline_verified": false,
+    "official_status": "unknown",
+    "official_status_verified": false,
+    "status": "pending_verification",
+    "countdown": "待確認"
   },
   {
     "id": "crowdgen-fireweed-zh-tw",
@@ -39,15 +70,14 @@
     "platform": "CrowdGen by Appen",
     "url": "https://crowdgen.com/fireweed-zh-tw/",
     "task_type": "AI 訓練／評估",
-    "eligibility": "居住台灣；中文母語；需再次確認是否仍收件",
-    "compensation": "US$8.40／小時",
+    "eligibility": "居住台灣；中文母語",
+    "compensation": "US$8.40／小時，待複核",
     "last_verified": "2026-10-10",
     "expires_at": null,
     "deadline_verified": false,
     "official_status": "unknown",
     "official_status_verified": false,
     "status": "pending_verification",
-    "countdown": "待確認",
-    "last_checked_at": "2026-12-11T01:28:57.537979+08:00"
+    "countdown": "待確認"
   }
 ]
