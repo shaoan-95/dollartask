@@ -1,4 +1,3 @@
-
 [
   {
     "id": "prolific-mandarin-ai-4855070101",
@@ -14,7 +13,8 @@
     "official_status": "unknown",
     "official_status_verified": false,
     "status": "pending_verification",
-    "countdown": "待確認"
+    "countdown": "待確認",
+    "last_checked_at": "2026-12-11T01:28:57.537979+08:00"
   },
   {
     "id": "newtonx-data-ai-research",
@@ -30,7 +30,8 @@
     "official_status": "unknown",
     "official_status_verified": false,
     "status": "pending_verification",
-    "countdown": "待確認"
+    "countdown": "待確認",
+    "last_checked_at": "2026-12-11T01:28:57.537979+08:00"
   },
   {
     "id": "crowdgen-fireweed-zh-tw",
@@ -46,6 +47,7 @@
     "official_status": "unknown",
     "official_status_verified": false,
     "status": "pending_verification",
-    "countdown": "待確認"
+    "countdown": "待確認",
+    "last_checked_at": "2026-12-11T01:28:57.537979+08:00"
   }
 ]
