@@ -1,0 +1,171 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#0b1020"><title>DollarTask｜台灣人的海外美金任務站 V3</title>
+<style>
+:root{--bg:#080d19;--panel:#111a2b;--panel2:#17243a;--line:#263650;--text:#f4f7ff;--muted:#9aa9c2;--green:#9bf0c1;--gold:#f2d28d;--red:#f1a1a1;--blue:#9fc7ff}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 50% -10%,#203858 0,#0b1221 42%,#080d19 78%);color:var(--text);font:15px/1.55 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}.wrap{max-width:1120px;margin:auto;padding:24px 20px 70px}.top{display:flex;justify-content:space-between;align-items:center;gap:12px}.brand{font-weight:900;font-size:21px;letter-spacing:.3px}.brand span{color:var(--green)}.topright{display:flex;align-items:center;gap:8px}.pill,.status{border:1px solid var(--line);border-radius:99px;padding:6px 10px;font-size:11px;color:var(--muted)}.hero{padding:52px 0 25px}.eyebrow{color:var(--green);font-size:11px;font-weight:800;letter-spacing:2px}.hero h1{font-size:clamp(34px,6vw,58px);line-height:1.07;letter-spacing:-1.5px;margin:12px 0}.hero p{max-width:690px;color:var(--muted);font-size:15px}.hero strong{color:var(--text)}.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:25px 0}.stat,.panel,.card{background:linear-gradient(145deg,#17243a,#101827);border:1px solid var(--line);border-radius:17px}.stat{padding:16px}.stat b{display:block;font-size:25px}.stat small{color:var(--muted)}.section{margin-top:32px}.head{display:flex;justify-content:space-between;align-items:end;gap:15px;margin-bottom:14px}.head h2{margin:0;font-size:22px}.head p{margin:4px 0 0;color:var(--muted);font-size:12px}.panel{padding:18px;margin-bottom:14px}.toolbar{display:flex;flex-wrap:wrap;gap:9px;margin-bottom:14px}.toolbar input,.toolbar select,.field input,.field select,.field textarea{background:#0b1424;border:1px solid var(--line);border-radius:10px;padding:11px 12px;color:var(--text);font:inherit;min-width:0}.toolbar input{flex:1;min-width:190px}.toolbar select{min-width:150px}.cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:13px}.card{padding:17px;display:flex;flex-direction:column;gap:11px}.cardtop{display:flex;justify-content:space-between;align-items:start;gap:9px}.card h3{margin:0;font-size:18px}.tag{font-size:10px;font-weight:800;border-radius:99px;padding:5px 9px;white-space:nowrap}.good{background:#173b30;color:var(--green)}.maybe{background:#44371e;color:var(--gold)}.bad{background:#44242d;color:var(--red)}.card p{margin:0;color:var(--muted);font-size:13px}.meta{display:grid;grid-template-columns:1fr 1fr;gap:8px}.meta div{background:#0b1424;border-radius:9px;padding:8px 10px}.meta small{display:block;color:var(--muted);font-size:10px}.meta b{font-size:12px}.actions{display:flex;gap:8px;flex-wrap:wrap;margin-top:auto}.btn{border:0;border-radius:10px;padding:10px 13px;font-weight:800;font-size:12px;text-decoration:none;display:inline-flex;align-items:center;justify-content:center;cursor:pointer}.primary{background:var(--green);color:#08170f}.secondary{border:1px solid var(--line);color:var(--text);background:transparent}.danger{color:var(--red);background:transparent;border:1px solid #58313a}.empty{display:none;text-align:center;color:var(--muted);padding:24px}.notice{padding:14px 16px;border:1px solid #5a4b2b;background:#282316;border-radius:13px;color:#e9d9b1;font-size:12px;margin-top:14px}.fine{font-size:11px;color:var(--muted)}.split{display:grid;grid-template-columns:1.2fr .8fr;gap:14px}.tasklist{display:grid;gap:9px}.task{display:grid;grid-template-columns:1fr auto;gap:10px;align-items:center;background:#0b1424;border:1px solid var(--line);border-radius:12px;padding:12px}.task b{font-size:13px}.task small{display:block;color:var(--muted);font-size:11px}.task .pay{text-align:right;color:var(--green);font-weight:900}.field{display:grid;gap:5px;margin-bottom:10px}.field label{font-size:11px;color:var(--muted)}.field input,.field select{width:100%}.fieldrow{display:grid;grid-template-columns:1fr 1fr;gap:9px}.foot{border-top:1px solid var(--line);margin-top:35px;padding-top:18px;color:var(--muted);font-size:11px}.foot a{color:var(--blue);margin-right:12px}.hide{display:none!important}
+@media(max-width:720px){.wrap{padding:18px 14px 50px}.hero{padding:38px 0 18px}.stats{grid-template-columns:1fr 1fr}.stats .stat:last-child{grid-column:span 2}.cards,.split{grid-template-columns:1fr}.head{align-items:start;flex-direction:column}.topright .pill{display:none}.fieldrow{grid-template-columns:1fr 1fr}}
+</style></head>
+<body><main class="wrap">
+<header class="top"><div class="brand">$ <span>DollarTask</span></div><div class="topright"><span class="pill">TAIWAN · REMOTE RESEARCH</span><span class="pill">V2.0 · 2026.12</span></div></header>
+<section class="hero"><div class="eyebrow">GET PAID FOR YOUR EXPERIENCE</div><h1>用你的真實體驗，<br><span style="color:var(--green)">賺取海外研究報酬。</span></h1><p>把海外付費訪談、問卷與產品測試平台集中管理。先看<strong>台灣參與資格</strong>，再查任務與報酬；不拿虛構的高薪案例充當真實職缺。</p></section>
+<div class="stats"><div class="stat"><b>6</b><small>已整理平台</small></div><div class="stat"><b>1</b><small>官方明確支援台灣的平台</small></div><div class="stat"><b>NT$0</b><small>本站不收報名費</small></div></div>
+
+<section class="section" id="liveFeed">
+ <div class="head"><div><h2>00 / 目前可查看的任務清單</h2><p>以下是截至 2026/12/10 找到的公開招募；先看資格與最後核對日期，按「查看原始招募」到官方／刊登頁確認是否仍收件。</p></div><span class="fine">公開資料整理 · 非平台即時 API</span></div>
+ <div class="stats">
+  <div class="stat"><b id="feedCount">5</b><small>筆公開任務／專案</small></div>
+  <div class="stat"><b>3</b><small>筆明確列出台灣資格</small></div>
+  <div class="stat"><b>2</b><small>筆需確認或條件較嚴格</small></div>
+ </div>
+ <div class="panel">
+  <div class="toolbar">
+   <input id="feedSearch" placeholder="搜尋任務名稱、平台、技能…">
+   <select id="feedEligibility"><option value="all">所有資格</option><option value="tw">明確列出台灣</option><option value="check">需再確認</option><option value="niche">專業／語言條件</option></select>
+   <select id="feedType"><option value="all">所有類型</option><option value="ai">AI 訓練／評估</option><option value="lang">語言／轉錄</option><option value="research">付費研究</option></select>
+   <select id="feedSort"><option value="recent">最近核對</option><option value="pay">報酬高到低</option></select>
+  </div>
+  <div class="cards" id="feedCards">
+   <article class="card feedcard" data-elig="niche" data-type="ai" data-pay="30" data-date="20261209" data-search="prolific simplified chinese mandarin ai training advanced speaker taiwan">
+    <div class="cardtop"><h3>AI 訓練：簡體中文／普通話評估</h3><span class="tag maybe">語言門檻高</span></div>
+    <p><b>Prolific · Remote · Taiwan</b></p><div class="meta"><div><small>刊登報酬參考</small><b>約 US$30／小時</b></div><div><small>工作內容</small><b>AI 模型訓練與評估</b></div><div><small>要求</small><b>高階簡體中文／普通話能力</b></div><div><small>時間</small><b>需可連續投入約 1 小時</b></div></div>
+    <p class="fine">這是 Prolific 的專案型招募，不是一般問卷。職缺寫明台灣遠端，但語言條件偏向進階簡體中文；不符合者不要硬投。頁面刊登於最近一週，實際名額以申請頁為準。</p>
+    <div class="actions"><a class="btn primary" href="https://job-boards.eu.greenhouse.io/prolificacademicltd/jobs/4855070101" target="_blank" rel="noopener">查看原始招募 ↗</a><span class="status">最近一週刊登</span></div>
+   </article>
+   <article class="card feedcard" data-elig="niche" data-type="research" data-pay="40" data-date="20261112" data-search="newtonx data analytics leader paid online research survey taiwan senior manager ai">
+    <div class="cardtop"><h3>企業資料與 AI 決策研究問卷</h3><span class="tag maybe">限資深主管</span></div>
+    <p><b>NewtonX · 全遠端 · 台灣列於適用地區</b></p><div class="meta"><div><small>報酬</small><b>US$40／次</b></div><div><small>時間</small><b>約 15 分鐘</b></div><div><small>資格</small><b>Senior Manager 以上</b></div><div><small>領域</small><b>企業資料／AI 管理</b></div></div>
+    <p class="fine">只適合企業內部資料、分析或 AI 部門的資深決策者，且企業已有 AI 實際部署或規劃 agentic AI。刊登頁約 4 週前更新；提交前再次確認仍開放。</p>
+    <div class="actions"><a class="btn primary" href="https://joblet.ai/jobs/data-and-analytics-leader-paid-online-research-study-remote-bxgppt18hlna?from=%2Fjobs" target="_blank" rel="noopener">查看研究與資格 ↗</a><span class="status">刊登約 4 週前</span></div>
+   </article>
+   <article class="card feedcard" data-elig="tw" data-type="lang" data-pay="0" data-date="20261207" data-search="tsmg audio transcription specialist chinese traditional taiwan transcription speech recognition">
+    <div class="cardtop"><h3>繁體中文（台灣）音訊轉錄專員</h3><span class="tag good">台灣遠端</span></div>
+    <p><b>TSMG · Remote in Taiwan · Part-time</b></p><div class="meta"><div><small>報酬</small><b>未公開</b></div><div><small>工作內容</small><b>音訊轉錄／語音資料</b></div><div><small>語言</small><b>繁體中文（台灣）</b></div><div><small>經驗</small><b>刊登稱不需專業經驗</b></div></div>
+    <p class="fine">第三方職缺索引於 2026/12/07 仍標示刊登中；薪資未公布，需在申請頁確認報酬、工時與合約型態。</p>
+    <div class="actions"><a class="btn primary" href="https://humanswanted.io/jobs/audio-transcription-specialist-chinese-traditional-taiwan-at-tsmg-489027c181cc" target="_blank" rel="noopener">查看招募資訊 ↗</a><span class="status">核對：12/07</span></div>
+   </article>
+   <article class="card feedcard" data-elig="tw" data-type="ai" data-pay="0" data-date="20261209" data-search="rws trainai search engine evaluator chinese traditional taiwan">
+    <div class="cardtop"><h3>搜尋引擎評估員－繁體中文（台灣）</h3><span class="tag good">地點標示台灣</span></div>
+    <p><b>RWS TrainAI · Remote · Taipei</b></p><div class="meta"><div><small>報酬</small><b>未公布</b></div><div><small>工時</small><b>約 5 小時／週</b></div><div><small>工作內容</small><b>搜尋結果品質評估</b></div><div><small>狀態</small><b>第三方索引標示仍開放</b></div></div>
+    <p class="fine">職缺頁未列薪資；第三方職缺索引於 2026/12/09 標示仍開放。申請前請以 RWS 官方申請頁確認最新狀態與報酬。</p>
+    <div class="actions"><a class="btn primary" href="https://humanswanted.io/jobs/search-engine-evaluator-chinese-traditional-taiwan-at-rws-trainai-c1357549bdd3" target="_blank" rel="noopener">查看招募資訊 ↗</a><span class="status">核對：12/09</span></div>
+   </article>
+   <article class="card feedcard" data-elig="check" data-type="ai" data-pay="8.4" data-date="20261010" data-search="crowdgen appen fireweed zh tw localization question generation ai rating chinese taiwan">
+    <div class="cardtop"><h3>AI 回答評分與中文題目撰寫</h3><span class="tag maybe">需確認是否仍收件</span></div>
+    <p><b>CrowdGen by Appen · Project Fireweed</b></p><div class="meta"><div><small>刊登報酬</small><b>US$8.40／小時</b></div><div><small>工作內容</small><b>評分 AI 回答、撰寫問題</b></div><div><small>資格</small><b>居住台灣、中文母語</b></div><div><small>偏好</small><b>細心、分析能力</b></div></div>
+    <p class="fine">公開頁面列出台灣居住與中文母語條件，但索引資料較舊（約 2 個月前核對），因此不列為已確認現正招募；點入後若無申請按鈕即視為已關閉。</p>
+    <div class="actions"><a class="btn primary" href="https://crowdgen.com/fireweed-zh-tw/" target="_blank" rel="noopener">查看專案頁 ↗</a><span class="status">舊資料，待複核</span></div>
+   </article>
+  </div>
+  <div class="empty" id="feedEmpty" style="display:none">沒有符合條件的公開任務。試試其他篩選條件。</div>
+  <div class="notice"><b>重要區分：</b>這裡列的是公開可查的招募頁，不代表已錄取或一定能申請成功。Prolific 的一般研究通常只會在登入後顯示給符合條件的個人帳號；Respondent 等平台也會依個人檔案配對，所以任何公開網站都無法保證顯示「你帳號裡全部」的私有邀請。</div>
+ </div>
+</section>
+
+<section class="section"><div class="head"><div><h2>01 / 海外研究平台</h2><p>平台入口與資格狀態；不等於平台目前有適合你的開放任務。</p></div><span class="fine">資料核對：2026/12/10</span></div>
+<div class="toolbar"><input id="search" placeholder="搜尋平台、任務類型、付款方式…"><select id="elig"><option value="all">所有資格狀態</option><option value="yes">官方支援台灣</option><option value="verify">需註冊／逐案確認</option><option value="no">台灣目前不支援</option></select><select id="order"><option value="priority">依推薦順序</option><option value="az">名稱 A–Z</option></select></div>
+<div class="cards" id="platforms">
+<article class="card" data-status="yes" data-name="Prolific" data-priority="1"><div class="cardtop"><h3>Prolific</h3><span class="tag good">官方支援台灣</span></div><p>學術研究、心理學研究、線上問卷。依所在地資格，年滿 18 歲並完成帳號及身分驗證；新註冊可能遇到候補名單。</p><div class="meta"><div><small>任務類型</small><b>研究問卷／學術研究</b></div><div><small>付款方式</small><b>PayPal</b></div><div><small>資格條件</small><b>居住地須在支援國家</b></div><div><small>本站判定</small><b>台灣列於官方名單</b></div></div><div class="actions"><a class="btn primary" href="https://www.prolific.com/participants" target="_blank" rel="noopener">參與者註冊 ↗</a><a class="btn secondary" href="https://participant-help.prolific.com/en/articles/445007-who-can-participate-in-studies-on-prolific" target="_blank" rel="noopener">資格來源</a></div></article>
+<article class="card" data-status="verify" data-name="Respondent" data-priority="2"><div class="cardtop"><h3>Respondent</h3><span class="tag maybe">逐案確認</span></div><p>市場研究、專業人士訪談與消費者研究。官方有 Worldwide 招募方式，但研究者可用篩選題排除不符合地區的申請者。</p><div class="meta"><div><small>任務類型</small><b>深度訪談／市場研究</b></div><div><small>付款方式</small><b>Tremendous 獎勵</b></div><div><small>台灣資格</small><b>不保證每案接受</b></div><div><small>適合對象</small><b>有職業／產業經驗者</b></div></div><div class="actions"><a class="btn primary" href="https://www.respondent.io/become-a-participant" target="_blank" rel="noopener">參與者註冊 ↗</a><a class="btn secondary" href="https://help.respondent.io/en/articles/5471299-what-countries-can-i-recruit-in-on-respondent" target="_blank" rel="noopener">全球招募說明</a></div></article>
+<article class="card" data-status="verify" data-name="UserTesting" data-priority="3"><div class="cardtop"><h3>UserTesting</h3><span class="tag maybe">需註冊確認</span></div><p>測試網站、APP、原型與操作流程。台灣未列在官方新體驗標準招募國家清單；官方建議透過註冊流程確認所在地是否開放。</p><div class="meta"><div><small>任務類型</small><b>網站／APP 測試</b></div><div><small>付款方式</small><b>PayPal</b></div><div><small>台灣資格</small><b>不可保證開放</b></div><div><small>注意事項</small><b>資料須填真實居住地</b></div></div><div class="actions"><a class="btn primary" href="https://www.usertesting.com/get-paid-to-test" target="_blank" rel="noopener">查看加入方式 ↗</a><a class="btn secondary" href="https://help.usertesting.com/hc/en-us/articles/11880389286429-Which-countries-can-I-test-in" target="_blank" rel="noopener">官方國家資訊</a></div></article>
+<article class="card" data-status="verify" data-name="dscout" data-priority="4"><div class="cardtop"><h3>dscout</h3><span class="tag maybe">需確認任務地區</span></div><p>手機日記、照片／影片回報與產品體驗研究。獎勵透過 PayPal 發放；每個 mission 的參與地區和資格不同。</p><div class="meta"><div><small>任務類型</small><b>手機日記／產品研究</b></div><div><small>付款方式</small><b>PayPal</b></div><div><small>付款時間</small><b>任務結束審核後約 10 工作天</b></div><div><small>台灣資格</small><b>需看個別 mission</b></div></div><div class="actions"><a class="btn primary" href="https://dscout.com/" target="_blank" rel="noopener">前往 dscout ↗</a><a class="btn secondary" href="https://dscoutparticipants.zendesk.com/hc/en-us/articles/35730442464660-Receiving-your-reward" target="_blank" rel="noopener">付款說明</a></div></article>
+<article class="card" data-status="verify" data-name="TestingTime" data-priority="5"><div class="cardtop"><h3>TestingTime</h3><span class="tag maybe">需確認地區</span></div><p>網站、手機 APP、軟體與產品可用性測試。官方說明邀請依所在地與研究需求配對；主要研究市場集中在歐洲。</p><div class="meta"><div><small>任務類型</small><b>可用性測試／訪談</b></div><div><small>付款時間</small><b>完成後依規則付款</b></div><div><small>台灣資格</small><b>註冊後確認邀請</b></div><div><small>注意事項</small><b>可能久候才有邀請</b></div></div><div class="actions"><a class="btn primary" href="https://www.testingtime.com/en/become-a-tester/" target="_blank" rel="noopener">成為測試者 ↗</a><a class="btn secondary" href="https://www.testingtime.com/en/become-paid-test-user/" target="_blank" rel="noopener">官方 FAQ</a></div></article>
+<article class="card" data-status="no" data-name="User Interviews" data-priority="6"><div class="cardtop"><h3>User Interviews</h3><span class="tag bad">台灣未列支援名單</span></div><p>使用者訪談、焦點團體與產品研究。官方目前公布的參與者支援國家清單未包含台灣，暫不列為台灣可申請平台。</p><div class="meta"><div><small>任務類型</small><b>訪談／焦點團體</b></div><div><small>台灣資格</small><b>官方清單未列出台灣</b></div><div><small>建議</small><b>日後重新核對政策</b></div><div><small>狀態</small><b>觀察名單</b></div></div><div class="actions"><a class="btn secondary" href="https://support.userinterviews.com/hc/en-us/articles/51535822654099-Countries-where-you-can-participate-in-studies" target="_blank" rel="noopener">官方國家名單 ↗</a></div></article>
+</div><div class="empty" id="noPlatforms">沒有符合條件的平台。</div>
+<div class="notice"><b>重要：</b>平台支援台灣 ≠ 每個研究都接受台灣使用者。不要使用 VPN 偽裝居住地，不要購買帳號或支付「保證錄取費」。研究報酬、名額與付款方式以該研究頁面及平台條款為準。</div></section>
+<section class="section"><div class="head"><div><h2>02 / 我的任務追蹤器</h2><p>看到實際招募的研究後，把連結和報酬存進來；本頁會幫你換算台幣與預估時薪。</p></div></div>
+<div class="split"><div class="panel"><div class="toolbar"><input id="taskSearch" placeholder="搜尋已儲存的任務…"><select id="taskSort"><option value="hourly">預估時薪高到低</option><option value="new">最近新增</option></select></div><div class="tasklist" id="taskList"><div class="empty" id="noTasks" style="display:block">目前還沒有儲存任務。把你在平台看到的真實招募資料新增到右側。</div></div></div>
+<div class="panel"><h3 style="margin:0 0 12px">新增一筆研究任務</h3><form id="taskForm"><div class="field"><label>任務名稱</label><input id="tname" required placeholder="例：Mobile banking app interview"></div><div class="fieldrow"><div class="field"><label>報酬金額</label><input id="tpay" type="number" min="0" step="0.01" required placeholder="75"></div><div class="field"><label>幣別</label><select id="tcurrency"><option value="USD">USD 美金</option><option value="GBP">GBP 英鎊</option><option value="EUR">EUR 歐元</option><option value="TWD">TWD 台幣</option></select></div></div><div class="fieldrow"><div class="field"><label>預估總時數</label><input id="thours" type="number" min="0.1" step="0.1" required placeholder="1"></div><div class="field"><label>申請狀態</label><select id="tstatus"><option>待申請</option><option>已申請</option><option>已錄取</option><option>已完成</option><option>未錄取</option></select></div></div><div class="field"><label>任務原始連結</label><input id="turl" type="url" placeholder="https://…"></div><div class="field"><label>匯率（每 1 單位外幣兌台幣）</label><input id="rate" type="number" min="0" step="0.0001" value="32.5"></div><button class="btn primary" type="submit" style="width:100%">＋ 儲存任務</button><p class="fine">匯率預設為示意值，可自行更新；實際入帳會受平台匯率、PayPal 費用及銀行費用影響。任務資料只存在這台裝置的瀏覽器。</p></form></div></div>
+</section>
+<section class="section"><div class="head"><div><h2>03 / 每日申請 SOP</h2><p>每天 3–5 小時，先完成資料建置，再集中申請高匹配度的研究。</p></div></div><div class="panel"><div class="tasklist"><div class="task"><div><b>① 完善個人檔案</b><small>職業、產業、使用過的產品、消費習慣、語言能力；資料務必真實。</small></div><span class="status">首次完成</span></div><div class="task"><div><b>② 每天檢查平台邀請</b><small>優先看 Prolific，再檢查 Respondent、dscout、TestingTime 等帳號通知。</small></div><span class="status">每日 30–45 分</span></div><div class="task"><div><b>③ 只申請符合條件的研究</b><small>讀清楚地區、裝置、語言、職業、時長、報酬及付款方式。</small></div><span class="status">每日 1–2 小時</span></div><div class="task"><div><b>④ 記錄申請與實際收入</b><small>把真實任務加入追蹤器，記錄申請、錄取、完成與收款狀態。</small></div><span class="status">每日 15 分</span></div></div></div></section>
+<footer class="foot"><b>官方資料來源</b><p><a href="https://participant-help.prolific.com/en/articles/445007-who-can-participate-in-studies-on-prolific" target="_blank">Prolific 台灣資格</a><a href="https://help.usertesting.com/hc/en-us/articles/11880389286429-Which-countries-can-I-test-in" target="_blank">UserTesting 國家資訊</a><a href="https://help.respondent.io/en/articles/5471299-what-countries-can-i-recruit-in-on-respondent" target="_blank">Respondent 全球招募</a><a href="https://dscoutparticipants.zendesk.com/hc/en-us/articles/35730442464660-Receiving-your-reward" target="_blank">dscout 付款說明</a><a href="https://www.testingtime.com/en/become-paid-test-user/" target="_blank">TestingTime FAQ</a><a href="https://support.userinterviews.com/hc/en-us/articles/51535822654099-Countries-where-you-can-participate-in-studies" target="_blank">User Interviews 國家名單</a></p><p>DollarTask 是獨立資訊整理工具，與上述平台無隸屬或背書關係。此版本不會登入第三方帳號，也無法讀取平台內部或登入後才顯示的即時任務；請以平台官方頁面為準。</p></footer>
+
+<section class="section" id="ultimate">
+ <div class="head"><div><h2>00 / ULTIMATE 任務搜尋中心</h2><p>2026-12-10 公開資料擴充版。任務數量會隨平台更新；下方將「具體職缺索引」與「平台任務入口」分開，避免把平台數誤當成可申請職缺數。</p></div><span class="pill">Taiwan-first</span></div>
+ <div class="stats">
+  <div class="stat"><b>311</b><small>聚合索引：列出台灣的 AI 專案</small></div>
+  <div class="stat"><b>662</b><small>另一索引：含 worldwide／未標地點專案</small></div>
+  <div class="stat"><b>28</b><small>較嚴格口徑：職缺明確列出台灣</small></div>
+ </div>
+ <div class="notice"><b>數字怎麼看：</b>這些是第三方職缺索引在 2026/12/10 的統計，收錄平台與「Taiwan／Worldwide／Remote」判定口徑不同，不能相加，也不等於你個人帳號可申請的數量。薪資只顯示職缺有公布的數字；不替未公布薪資的職缺估價。</div>
+ <div class="panel">
+  <h3>Ａ｜先看「具體職缺」資料庫</h3>
+  <p class="fine">這些頁面會持續列出任務名稱、平台、地點與原始申請連結；進入後再用 Taiwan 篩選並核對職缺資格。</p>
+  <div class="cards">
+   <article class="card"><div class="cardtop"><h3>Humans Wanted｜AI 訓練職缺</h3><span class="tag good">每日更新</span></div><div class="meta"><div><small>索引數</small><b>311 個列出台灣的專案</b></div><div><small>更新</small><b>2026/12/10</b></div><div><small>另有</small><b>Worldwide／Remote 職缺</b></div><div><small>薪資</small><b>僅列刊登有寫的數字</b></div></div><p class="fine">大部分是 micro1；請逐筆點入原始平台確認工作地點、資格與薪資。</p><div class="actions"><a class="btn primary" href="https://humanswanted.io/projects/in/taiwan" target="_blank" rel="noopener">瀏覽台灣職缺 ↗</a></div></article>
+   <article class="card"><div class="cardtop"><h3>AI Work Central｜台灣 AI 遠端工作</h3><span class="tag good">職缺索引</span></div><div class="meta"><div><small>索引數</small><b>28 筆明確列出台灣</b></div><div><small>平台</small><b>10 個</b></div><div><small>更新</small><b>2026/12/09</b></div><div><small>涵蓋</small><b>AI／語言／搜尋評估</b></div></div><div class="actions"><a class="btn primary" href="https://aiworkcentral.com/remote/taiwan" target="_blank" rel="noopener">瀏覽任務 ↗</a></div></article>
+   <article class="card"><div class="cardtop"><h3>CredentialWork｜台灣 AI 訓練職缺</h3><span class="tag maybe">逐筆核對</span></div><div class="meta"><div><small>索引數</small><b>17 個明確列出台灣</b></div><div><small>平台</small><b>5 個</b></div><div><small>更新</small><b>2026/12/09</b></div><div><small>薪資</small><b>目前均未在摘要公布</b></div></div><div class="actions"><a class="btn primary" href="https://credentialwork.com/countries/taiwan/" target="_blank" rel="noopener">瀏覽職缺 ↗</a></div></article>
+   <article class="card"><div class="cardtop"><h3>RaterDesk｜評分與資料標註</h3><span class="tag good">多次／日核對</span></div><div class="meta"><div><small>任務</small><b>23 個台灣任務</b></div><div><small>平台</small><b>OneForma、Welo Data、RWS</b></div><div><small>工作</small><b>搜尋評估、語言、資料收集</b></div><div><small>最高刊登報酬</small><b>US$24／小時</b></div></div><div class="actions"><a class="btn primary" href="https://raterdesk.com/en/jobs/country/taiwan" target="_blank" rel="noopener">瀏覽任務 ↗</a></div></article>
+  </div>
+ </div>
+ <div class="panel">
+  <h3>Ｂ｜海外平台任務入口</h3>
+  <p class="fine">以下是可直接查看／註冊的平台入口，不代表每個平台目前都有台灣可做的任務。登入後依個人檔案、語言與所在地配對。</p>
+  <div class="toolbar"><input id="platformSearch" placeholder="搜尋平台，例如 OneForma、uTest…"><select id="platformGroup"><option value="all">所有類別</option><option value="ai">AI 訓練／標註</option><option value="test">網站／APP 測試</option><option value="research">付費研究</option><option value="language">語言／轉錄</option></select></div>
+  <div class="cards" id="platformCards">
+   <article class="card platform" data-group="ai" data-name="micro1"><h3>micro1</h3><p>AI 專家評估、標註、專業領域任務</p><a href="https://www.micro1.ai/" target="_blank" rel="noopener">官方入口 ↗</a></article>
+   <article class="card platform" data-group="ai" data-name="outlier"><h3>Outlier</h3><p>生成式 AI 回答評估、寫作與專業任務</p><a href="https://outlier.ai/" target="_blank" rel="noopener">官方入口 ↗</a></article>
+   <article class="card platform" data-group="ai" data-name="crowdgen appen"><h3>CrowdGen（Appen）</h3><p>資料收集、搜尋評估、AI 訓練</p><a href="https://crowdgen.com/" target="_blank" rel="noopener">官方入口 ↗</a></article>
+   <article class="card platform" data-group="ai" data-name="oneforma centific"><h3>OneForma（Centific）</h3><p>語言、資料收集、AI 評估</p><a href="https://www.oneforma.com/jobs/" target="_blank" rel="noopener">職缺入口 ↗</a></article>
+   <article class="card platform" data-group="ai" data-name="welocalize welo data"><h3>Welo Data（Welocalize）</h3><p>搜尋／廣告評估、語言與 AI 任務</p><a href="https://jobs.lever.co/welocalize" target="_blank" rel="noopener">職缺入口 ↗</a></article>
+   <article class="card platform" data-group="ai" data-name="rws trainai"><h3>RWS TrainAI</h3><p>搜尋評估、語言資料與 AI 訓練</p><a href="https://www.rws.com/artificial-intelligence/train-ai-data-services/" target="_blank" rel="noopener">官方入口 ↗</a></article>
+   <article class="card platform" data-group="ai" data-name="lilt"><h3>LILT</h3><p>語言專家、翻譯與 AI 資料工作</p><a href="https://lilt.com/careers" target="_blank" rel="noopener">職缺入口 ↗</a></article>
+   <article class="card platform" data-group="ai" data-name="volga partners"><h3>Volga Partners</h3><p>多語言 AI 評估與資料任務</p><a href="https://volgapartners.com/" target="_blank" rel="noopener">官方入口 ↗</a></article>
+   <article class="card platform" data-group="ai" data-name="imerit"><h3>iMerit</h3><p>資料標註、專業領域 AI 任務</p><a href="https://imerit.net/" target="_blank" rel="noopener">官方入口 ↗</a></article>
+   <article class="card platform" data-group="ai" data-name="dataforce transperfect"><h3>DataForce（TransPerfect）</h3><p>語音、影像、文字資料收集</p><a href="https://dataforcecommunity.transperfect.com/" target="_blank" rel="noopener">官方入口 ↗</a></article>
+   <article class="card platform" data-group="ai" data-name="telus digital"><h3>TELUS Digital AI Community</h3><p>搜尋／地圖品質評估與語言工作</p><a href="https://www.telusdigital.com/careers/ai-community" target="_blank" rel="noopener">官方入口 ↗</a></article>
+   <article class="card platform" data-group="ai" data-name="alignerr"><h3>Alignerr</h3><p>專業領域 AI 評估與標註</p><a href="https://www.alignerr.com/" target="_blank" rel="noopener">官方入口 ↗</a></article>
+   <article class="card platform" data-group="test" data-name="utest"><h3>uTest</h3><p>軟體測試、測試案例與錯誤回報</p><a href="https://www.utest.com/" target="_blank" rel="noopener">官方入口 ↗</a></article>
+   <article class="card platform" data-group="test" data-name="test io"><h3>Test IO</h3><p>網站與 APP 錯誤測試</p><a href="https://test.io/" target="_blank" rel="noopener">官方入口 ↗</a></article>
+   <article class="card platform" data-group="test" data-name="testbirds"><h3>Testbirds</h3><p>可用性測試與軟體測試</p><a href="https://www.testbirds.com/" target="_blank" rel="noopener">官方入口 ↗</a></article>
+   <article class="card platform" data-group="test" data-name="userlytics"><h3>Userlytics</h3><p>網站／APP 使用者體驗測試</p><a href="https://www.userlytics.com/tester" target="_blank" rel="noopener">官方入口 ↗</a></article>
+   <article class="card platform" data-group="test" data-name="testerwork"><h3>Tester Work</h3><p>APP／網站測試與錯誤回報</p><a href="https://testerwork.com/" target="_blank" rel="noopener">官方入口 ↗</a></article>
+   <article class="card platform" data-group="research" data-name="prolific"><h3>Prolific</h3><p>學術研究與 AI 研究；官方支援台灣參與者</p><a href="https://www.prolific.com/participants" target="_blank" rel="noopener">參與者入口 ↗</a></article>
+   <article class="card platform" data-group="research" data-name="respondent"><h3>Respondent</h3><p>付費訪談與市場研究；逐案看招募地區</p><a href="https://www.respondent.io/participants" target="_blank" rel="noopener">參與者入口 ↗</a></article>
+   <article class="card platform" data-group="research" data-name="cloudresearch connect"><h3>CloudResearch Connect</h3><p>研究問卷與研究參與</p><a href="https://www.cloudresearch.com/products/connect-for-participants/" target="_blank" rel="noopener">參與者入口 ↗</a></article>
+   <article class="card platform" data-group="research" data-name="testable minds"><h3>Testable Minds</h3><p>學術心理學與行為研究</p><a href="https://minds.testable.org/" target="_blank" rel="noopener">參與者入口 ↗</a></article>
+   <article class="card platform" data-group="language" data-name="clickworker"><h3>Clickworker</h3><p>文字、資料、研究與微型任務</p><a href="https://www.clickworker.com/clickworker/" target="_blank" rel="noopener">官方入口 ↗</a></article>
+   <article class="card platform" data-group="language" data-name="gotranscript"><h3>GoTranscript</h3><p>音訊轉錄與字幕</p><a href="https://gotranscript.com/transcription-jobs" target="_blank" rel="noopener">職缺入口 ↗</a></article>
+   <article class="card platform" data-group="language" data-name="transperfect dataforce"><h3>TransPerfect DataForce</h3><p>語音、語言資料收集與轉錄</p><a href="https://www.transperfect.com/dataforce" target="_blank" rel="noopener">官方入口 ↗</a></article>
+  </div>
+ </div>
+ <div class="notice"><b>使用原則：</b>不把「平台可註冊」標成「台灣有任務」；不把「任務索引頁」標成平台官方；不把第三方統計當成保證收入。任何要求先付押金、購買課程或提供網銀密碼的招募都不要參加。</div>
+</section>
+
+</main>
+<script>
+const $=id=>document.getElementById(id);const platformWrap=$('platforms');function filterPlatforms(){let term=$('search').value.trim().toLowerCase(),status=$('elig').value,arr=[...platformWrap.children];arr.sort((a,b)=>$('order').value==='az'?a.dataset.name.localeCompare(b.dataset.name):+a.dataset.priority-+b.dataset.priority);arr.forEach(c=>{let ok=(status==='all'||c.dataset.status===status)&&(!term||c.innerText.toLowerCase().includes(term));c.classList.toggle('hide',!ok);platformWrap.appendChild(c)});$('noPlatforms').style.display=arr.some(c=>!c.classList.contains('hide'))?'none':'block'}['search','elig','order'].forEach(id=>$(id).addEventListener('input',filterPlatforms));filterPlatforms();
+const KEY='dollartask_tasks_v2';let tasks=[];try{tasks=JSON.parse(localStorage.getItem(KEY)||'[]')}catch(e){tasks=[]}const rates={USD:32.5,GBP:41.2,EUR:35.1,TWD:1};function save(){localStorage.setItem(KEY,JSON.stringify(tasks));renderTasks()}function hourly(t){let r=t.currency==='TWD'?1:Number(t.rate||rates[t.currency]||1);return t.pay*r/t.hours}function money(n){return 'NT$'+Math.round(n).toLocaleString('zh-TW')}function renderTasks(){let term=$('taskSearch').value.trim().toLowerCase(),arr=[...tasks];arr=arr.filter(t=>(t.name+' '+t.status).toLowerCase().includes(term));arr.sort((a,b)=>$('taskSort').value==='new'?b.created-a.created:hourly(b)-hourly(a));$('taskList').innerHTML='';$('noTasks').style.display=arr.length?'none':'block';arr.forEach(t=>{let el=document.createElement('div');el.className='task';let left=document.createElement('div'),title=document.createElement('b'),sub=document.createElement('small'),right=document.createElement('div'),pay=document.createElement('div'),rate=document.createElement('small'),del=document.createElement('button');title.textContent=t.name;sub.textContent=`${t.status} · ${t.pay} ${t.currency} · ${t.hours} 小時` ;left.append(title,sub);pay.className='pay';pay.textContent=money(t.pay*(t.currency==='TWD'?1:t.rate));rate.textContent=`約 ${money(hourly(t))}/小時`;del.className='btn danger';del.textContent='刪除';del.onclick=()=>{tasks=tasks.filter(x=>x.id!==t.id);save()};right.append(pay,rate,del);if(t.url){let a=document.createElement('a');a.href=t.url;a.target='_blank';a.rel='noopener';a.className='btn secondary';a.textContent='開啟任務 ↗';right.append(a)}el.append(left,right);$('taskList').append(el)})} $('taskForm').addEventListener('submit',e=>{e.preventDefault();let currency=$('tcurrency').value;let rate=currency==='TWD'?1:Number($('rate').value||rates[currency]);tasks.push({id:Date.now()+Math.random(),created:Date.now(),name:$('tname').value.trim(),pay:Number($('tpay').value),currency,hours:Number($('thours').value),status:$('tstatus').value,url:$('turl').value.trim(),rate});save();e.target.reset();$('rate').value=rate});$('taskSearch').addEventListener('input',renderTasks);$('taskSort').addEventListener('change',renderTasks);renderTasks();
+
+const feedCards=[...document.querySelectorAll('.feedcard')];
+function filterFeed(){
+ const q=document.getElementById('feedSearch').value.trim().toLowerCase();
+ const elig=document.getElementById('feedEligibility').value;
+ const type=document.getElementById('feedType').value;
+ const sort=document.getElementById('feedSort').value;
+ feedCards.sort((a,b)=>sort==='pay'?Number(b.dataset.pay)-Number(a.dataset.pay):Number(b.dataset.date)-Number(a.dataset.date));
+ const box=document.getElementById('feedCards');
+ feedCards.forEach(c=>{
+  const okQ=!q||c.dataset.search.includes(q)||c.innerText.toLowerCase().includes(q);
+  const okE=elig==='all'||c.dataset.elig===elig;
+  const okT=type==='all'||c.dataset.type===type;
+  c.classList.toggle('hide',!(okQ&&okE&&okT));
+  box.appendChild(c);
+ });
+ const n=feedCards.filter(c=>!c.classList.contains('hide')).length;
+ document.getElementById('feedEmpty').style.display=n?'none':'block';
+ document.getElementById('feedCount').textContent=n;
+}
+['feedSearch','feedEligibility','feedType','feedSort'].forEach(id=>document.getElementById(id).addEventListener('input',filterFeed));
+filterFeed();
+
+
+const ps=[...document.querySelectorAll('.platform')];
+function filterPlatforms(){const q=document.getElementById('platformSearch').value.toLowerCase();const g=document.getElementById('platformGroup').value;ps.forEach(x=>x.classList.toggle('hide',!(x.dataset.name.includes(q)||x.innerText.toLowerCase().includes(q))||(g!=='all'&&x.dataset.group!==g)));}
+document.getElementById('platformSearch').addEventListener('input',filterPlatforms);
+document.getElementById('platformGroup').addEventListener('change',filterPlatforms);
+filterPlatforms();
+
+</script></body></html>
