@@ -12,7 +12,6 @@ permissions:
 jobs:
   maintain:
     runs-on: ubuntu-latest
-
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
@@ -22,13 +21,16 @@ jobs:
         with:
           python-version: "3.12"
 
-      - name: Run daily maintenance
+      - name: Discover Taiwan AI-work listings
+        run: python scripts/discover_jobs.py
+
+      - name: Maintain and archive task data
         run: python scripts/maintain_jobs.py
 
       - name: Commit updated task data
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add jobs.json
-          git diff --cached --quiet || git commit -m "Daily task maintenance"
+          git add jobs.json jobs_history.json
+          git diff --cached --quiet || git commit -m "Daily task discovery and maintenance"
           git push
