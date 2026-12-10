@@ -22,7 +22,7 @@ jobs:
           python-version: "3.12"
 
       - name: Discover Taiwan AI-work listings
-        run: python scripts/discover_jobs.py/discover_jobs.py
+        run: python scripts/discover_jobs.py/scripts/discover_jobs.py
 
       - name: Maintain and archive task data
         run: python scripts/maintain_jobs.py
