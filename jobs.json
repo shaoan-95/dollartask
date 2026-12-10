@@ -1,0 +1,51 @@
+
+[
+  {
+    "id": "prolific-mandarin-ai-4855070101",
+    "title": "AI 訓練：簡體中文／普通話評估",
+    "platform": "Prolific",
+    "url": "https://job-boards.eu.greenhouse.io/",
+    "task_type": "AI 訓練／評估",
+    "eligibility": "台灣遠端；需確認官方職缺是否仍開放及語言要求",
+    "compensation": "約 US$30／小時",
+    "last_verified": "2026-12-09",
+    "expires_at": null,
+    "deadline_verified": false,
+    "official_status": "unknown",
+    "official_status_verified": false,
+    "status": "pending_verification",
+    "countdown": "待確認"
+  },
+  {
+    "id": "newtonx-data-ai-research",
+    "title": "企業資料與 AI 決策研究問卷",
+    "platform": "NewtonX",
+    "url": "https://joblet.ai/",
+    "task_type": "付費研究",
+    "eligibility": "台灣；限符合職務與資歷條件者",
+    "compensation": "約 US$40／次",
+    "last_verified": "2026-11-12",
+    "expires_at": null,
+    "deadline_verified": false,
+    "official_status": "unknown",
+    "official_status_verified": false,
+    "status": "pending_verification",
+    "countdown": "待確認"
+  },
+  {
+    "id": "crowdgen-fireweed-zh-tw",
+    "title": "AI 回答評分與中文題目撰寫",
+    "platform": "CrowdGen by Appen",
+    "url": "https://crowdgen.com/fireweed-zh-tw/",
+    "task_type": "AI 訓練／評估",
+    "eligibility": "居住台灣；中文母語；需再次確認是否仍收件",
+    "compensation": "US$8.40／小時",
+    "last_verified": "2026-10-10",
+    "expires_at": null,
+    "deadline_verified": false,
+    "official_status": "unknown",
+    "official_status_verified": false,
+    "status": "pending_verification",
+    "countdown": "待確認"
+  }
+]
