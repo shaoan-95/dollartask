@@ -14,7 +14,7 @@
     "official_status_verified": false,
     "status": "pending_verification",
     "countdown": "待確認",
-    "last_checked_at": "2026-12-25T12:31:33.859817+08:00"
+    "last_checked_at": "2026-12-26T12:29:44.863344+08:00"
   },
   {
     "id": "newtonx-data-ai-research",
@@ -31,7 +31,7 @@
     "official_status_verified": false,
     "status": "pending_verification",
     "countdown": "待確認",
-    "last_checked_at": "2026-12-25T12:31:33.859817+08:00"
+    "last_checked_at": "2026-12-26T12:29:44.863344+08:00"
   },
   {
     "id": "tsmg-taiwan-transcription",
@@ -48,7 +48,7 @@
     "official_status_verified": false,
     "status": "pending_verification",
     "countdown": "待確認",
-    "last_checked_at": "2026-12-25T12:31:33.859817+08:00"
+    "last_checked_at": "2026-12-26T12:29:44.863344+08:00"
   },
   {
     "id": "rws-taiwan-search-evaluator",
@@ -65,7 +65,7 @@
     "official_status_verified": false,
     "status": "pending_verification",
     "countdown": "待確認",
-    "last_checked_at": "2026-12-25T12:31:33.859817+08:00"
+    "last_checked_at": "2026-12-26T12:29:44.863344+08:00"
   },
   {
     "id": "crowdgen-fireweed-zh-tw",
@@ -82,7 +82,7 @@
     "official_status_verified": false,
     "status": "pending_verification",
     "countdown": "待確認",
-    "last_checked_at": "2026-12-25T12:31:33.859817+08:00"
+    "last_checked_at": "2026-12-26T12:29:44.863344+08:00"
   },
   {
     "id": "hw-jobs-traditional-chinese-search-evaluator-taiwan-at-oneforma-07b2198a07aa",
@@ -101,7 +101,7 @@
     "countdown": "待確認",
     "discovery_source": "https://humanswanted.io/projects/in/taiwan",
     "discovered_at": "2026-12-11T02:15:27.363856+08:00",
-    "last_checked_at": "2026-12-25T12:31:33.859817+08:00"
+    "last_checked_at": "2026-12-26T12:29:44.863344+08:00"
   },
   {
     "id": "hw-jobs-mandarin-quality-assurance-lead-qal-at-sme-careers-eca9e84287e0",
@@ -120,7 +120,7 @@
     "countdown": "待確認",
     "discovery_source": "https://humanswanted.io/projects/in/taiwan",
     "discovered_at": "2026-12-11T02:15:27.363856+08:00",
-    "last_checked_at": "2026-12-25T12:31:33.859817+08:00"
+    "last_checked_at": "2026-12-26T12:29:44.863344+08:00"
   },
   {
     "id": "hw-jobs-maps-personalization-relevance-rater-chinese-taiwan-at-welo-data-3729d819b75a",
@@ -139,7 +139,7 @@
     "countdown": "待確認",
     "discovery_source": "https://humanswanted.io/projects/in/taiwan",
     "discovered_at": "2026-12-11T02:15:27.363856+08:00",
-    "last_checked_at": "2026-12-25T12:31:33.859817+08:00"
+    "last_checked_at": "2026-12-26T12:29:44.863344+08:00"
   },
   {
     "id": "hw-jobs-bilingual-chinese-english-speakers-audio-recording-at-perle-42cb52e10454",
@@ -158,7 +158,7 @@
     "countdown": "待確認",
     "discovery_source": "https://humanswanted.io/projects/in/taiwan",
     "discovered_at": "2026-12-11T02:15:27.363856+08:00",
-    "last_checked_at": "2026-12-25T12:31:33.859817+08:00"
+    "last_checked_at": "2026-12-26T12:29:44.863344+08:00"
   },
   {
     "id": "hw-jobs-ai-benchmark-engineer-native-language-specialist-chinese-at-lilt-6d0d7c6a676d",
@@ -177,7 +177,7 @@
     "countdown": "待確認",
     "discovery_source": "https://humanswanted.io/projects/in/taiwan",
     "discovered_at": "2026-12-11T02:15:27.363856+08:00",
-    "last_checked_at": "2026-12-25T12:31:33.859817+08:00"
+    "last_checked_at": "2026-12-26T12:29:44.863344+08:00"
   },
   {
     "id": "hw-jobs-quality-control-specialist-for-ai-ml-with-chinese-at-tsmg-194d35bf82d8",
@@ -196,7 +196,7 @@
     "countdown": "待確認",
     "discovery_source": "https://humanswanted.io/projects/in/taiwan",
     "discovered_at": "2026-12-11T02:15:27.363856+08:00",
-    "last_checked_at": "2026-12-25T12:31:33.859817+08:00"
+    "last_checked_at": "2026-12-26T12:29:44.863344+08:00"
   },
   {
     "id": "hw-jobs-audio-recording-project-mandarin-guoyu-taiwan-at-welo-data-feeca9e79af5",
@@ -215,7 +215,7 @@
     "countdown": "待確認",
     "discovery_source": "https://humanswanted.io/projects/in/taiwan",
     "discovered_at": "2026-12-11T02:15:27.363856+08:00",
-    "last_checked_at": "2026-12-25T12:31:33.859817+08:00"
+    "last_checked_at": "2026-12-26T12:29:44.863344+08:00"
   },
   {
     "id": "hw-jobs-traditional-chinese-taiwan-content-reviewer-at-welo-data-a14220a78d95",
@@ -234,7 +234,7 @@
     "countdown": "待確認",
     "discovery_source": "https://humanswanted.io/projects/in/taiwan",
     "discovered_at": "2026-12-11T02:15:27.363856+08:00",
-    "last_checked_at": "2026-12-25T12:31:33.859817+08:00"
+    "last_checked_at": "2026-12-26T12:29:44.863344+08:00"
   },
   {
     "id": "hw-jobs-ai-trainers-network-traditional-chinese-taiwan-at-welo-data-4605c2d2683d",
@@ -253,7 +253,7 @@
     "countdown": "待確認",
     "discovery_source": "https://humanswanted.io/projects/in/taiwan",
     "discovered_at": "2026-12-11T02:15:27.363856+08:00",
-    "last_checked_at": "2026-12-25T12:31:33.859817+08:00"
+    "last_checked_at": "2026-12-26T12:29:44.863344+08:00"
   },
   {
     "id": "hw-jobs-ads-quality-rater-mandarin-taiwan-at-welo-data-8cbdb2110fd5",
@@ -272,7 +272,7 @@
     "countdown": "待確認",
     "discovery_source": "https://humanswanted.io/projects/in/taiwan",
     "discovered_at": "2026-12-11T02:15:27.363856+08:00",
-    "last_checked_at": "2026-12-25T12:31:33.859817+08:00"
+    "last_checked_at": "2026-12-26T12:29:44.863344+08:00"
   },
   {
     "id": "hw-jobs-us-taxpayer-redacted-2025-tax-return-paid-at-micro1-0c91f8387814",
@@ -291,7 +291,7 @@
     "countdown": "待確認",
     "discovery_source": "https://humanswanted.io/projects/in/taiwan",
     "discovered_at": "2026-12-11T02:15:27.363856+08:00",
-    "last_checked_at": "2026-12-25T12:31:33.859817+08:00"
+    "last_checked_at": "2026-12-26T12:29:44.863344+08:00"
   },
   {
     "id": "hw-jobs-generalist-us-tax-payer-at-micro1-15e33f3afdb5",
@@ -310,7 +310,7 @@
     "countdown": "待確認",
     "discovery_source": "https://humanswanted.io/projects/in/taiwan",
     "discovered_at": "2026-12-11T02:15:27.363856+08:00",
-    "last_checked_at": "2026-12-25T12:31:33.859817+08:00"
+    "last_checked_at": "2026-12-26T12:29:44.863344+08:00"
   },
   {
     "id": "hw-jobs-spectrum-auction-strategist-auction-expert-at-micro1-17f50a512219",
@@ -329,7 +329,7 @@
     "countdown": "待確認",
     "discovery_source": "https://humanswanted.io/projects/in/taiwan",
     "discovered_at": "2026-12-11T02:15:27.363856+08:00",
-    "last_checked_at": "2026-12-25T12:31:33.859817+08:00"
+    "last_checked_at": "2026-12-26T12:29:44.863344+08:00"
   },
   {
     "id": "hw-jobs-video-data-collector-insta360-x-series-at-micro1-308e720fde2f",
@@ -348,7 +348,7 @@
     "countdown": "待確認",
     "discovery_source": "https://humanswanted.io/projects/in/taiwan",
     "discovered_at": "2026-12-11T02:15:27.363856+08:00",
-    "last_checked_at": "2026-12-25T12:31:33.859817+08:00"
+    "last_checked_at": "2026-12-26T12:29:44.863344+08:00"
   },
   {
     "id": "hw-jobs-language-reviewer-at-micro1-31dae901c72a",
@@ -367,7 +367,7 @@
     "countdown": "待確認",
     "discovery_source": "https://humanswanted.io/projects/in/taiwan",
     "discovered_at": "2026-12-11T02:15:27.363856+08:00",
-    "last_checked_at": "2026-12-25T12:31:33.859817+08:00"
+    "last_checked_at": "2026-12-26T12:29:44.863344+08:00"
   },
   {
     "id": "hw-jobs-photographer-sony-a1-ii-or-a7r-vi-remote-project-based-at-micro1-4ff9da985970",
@@ -386,7 +386,7 @@
     "countdown": "待確認",
     "discovery_source": "https://humanswanted.io/projects/in/taiwan",
     "discovered_at": "2026-12-11T02:15:27.363856+08:00",
-    "last_checked_at": "2026-12-25T12:31:33.859817+08:00"
+    "last_checked_at": "2026-12-26T12:29:44.863344+08:00"
   },
   {
     "id": "hw-jobs-mandarin-speaking-iphone-video-recorder-us-at-micro1-8d607bddf0c6",
@@ -405,7 +405,7 @@
     "countdown": "待確認",
     "discovery_source": "https://humanswanted.io/projects/in/taiwan",
     "discovered_at": "2026-12-11T02:15:27.363856+08:00",
-    "last_checked_at": "2026-12-25T12:31:33.859817+08:00"
+    "last_checked_at": "2026-12-26T12:29:44.863344+08:00"
   },
   {
     "id": "hw-jobs-korean-speaking-iphone-video-recorder-us-at-micro1-a0bf8bd4c701",
@@ -424,7 +424,7 @@
     "countdown": "待確認",
     "discovery_source": "https://humanswanted.io/projects/in/taiwan",
     "discovered_at": "2026-12-11T02:15:27.363856+08:00",
-    "last_checked_at": "2026-12-25T12:31:33.859817+08:00"
+    "last_checked_at": "2026-12-26T12:29:44.863344+08:00"
   },
   {
     "id": "hw-jobs-iphone-video-recorder-uk-at-micro1-a67e34eb7389",
@@ -443,7 +443,7 @@
     "countdown": "待確認",
     "discovery_source": "https://humanswanted.io/projects/in/taiwan",
     "discovered_at": "2026-12-11T02:15:27.363856+08:00",
-    "last_checked_at": "2026-12-25T12:31:33.859817+08:00"
+    "last_checked_at": "2026-12-26T12:29:44.863344+08:00"
   },
   {
     "id": "hw-jobs-iphone-video-recorder-mexico-at-micro1-a843a0d73227",
@@ -462,7 +462,7 @@
     "countdown": "待確認",
     "discovery_source": "https://humanswanted.io/projects/in/taiwan",
     "discovered_at": "2026-12-11T02:15:27.363856+08:00",
-    "last_checked_at": "2026-12-25T12:31:33.859817+08:00"
+    "last_checked_at": "2026-12-26T12:29:44.863344+08:00"
   },
   {
     "id": "hw-jobs-video-data-collector-insta360-x-series-india-singapore-at-micro1-c2314d63089a",
@@ -481,7 +481,7 @@
     "countdown": "待確認",
     "discovery_source": "https://humanswanted.io/projects/in/taiwan",
     "discovered_at": "2026-12-11T02:15:27.363856+08:00",
-    "last_checked_at": "2026-12-25T12:31:33.859817+08:00"
+    "last_checked_at": "2026-12-26T12:29:44.863344+08:00"
   },
   {
     "id": "hw-jobs-iphone-video-recorder-france-at-micro1-d1b5703f345a",
@@ -500,7 +500,7 @@
     "countdown": "待確認",
     "discovery_source": "https://humanswanted.io/projects/in/taiwan",
     "discovered_at": "2026-12-11T02:15:27.363856+08:00",
-    "last_checked_at": "2026-12-25T12:31:33.859817+08:00"
+    "last_checked_at": "2026-12-26T12:29:44.863344+08:00"
   },
   {
     "id": "hw-jobs-paid-video-recording-opportunity-germany-at-micro1-d60da39af608",
@@ -519,7 +519,7 @@
     "countdown": "待確認",
     "discovery_source": "https://humanswanted.io/projects/in/taiwan",
     "discovered_at": "2026-12-11T02:15:27.363856+08:00",
-    "last_checked_at": "2026-12-25T12:31:33.859817+08:00"
+    "last_checked_at": "2026-12-26T12:29:44.863344+08:00"
   },
   {
     "id": "hw-jobs-new",
@@ -538,7 +538,7 @@
     "countdown": "待確認",
     "discovery_source": "https://humanswanted.io/projects/in/taiwan",
     "discovered_at": "2026-12-11T02:15:27.363856+08:00",
-    "last_checked_at": "2026-12-25T12:31:33.859817+08:00"
+    "last_checked_at": "2026-12-26T12:29:44.863344+08:00"
   },
   {
     "id": "hw--china-and-russia-corporate-and-regulatory-legal-specialist-at-volga-partners-d5ff1c1d7018",
@@ -557,7 +557,7 @@
     "countdown": "待確認",
     "discovery_source": "https://humanswanted.io/projects/in/taiwan",
     "discovered_at": "2026-12-11T09:09:32.609321+08:00",
-    "last_checked_at": "2026-12-25T12:31:33.859817+08:00"
+    "last_checked_at": "2026-12-26T12:29:44.863344+08:00"
   },
   {
     "id": "hw-jobs-paid-data-sourcing-opportunity-for-us-taxpayers-at-micro1-0c91f8387814",
@@ -576,7 +576,7 @@
     "countdown": "待確認",
     "discovery_source": "https://humanswanted.io/projects/in/taiwan",
     "discovered_at": "2026-12-11T09:09:32.609321+08:00",
-    "last_checked_at": "2026-12-25T12:31:33.859817+08:00"
+    "last_checked_at": "2026-12-26T12:29:44.863344+08:00"
   },
   {
     "id": "hw-jobs-photographer-australia-and-new-zealand-only-at-micro1-17593ea62e77",
@@ -595,7 +595,7 @@
     "countdown": "待確認",
     "discovery_source": "https://humanswanted.io/projects/in/taiwan",
     "discovered_at": "2026-12-11T09:09:32.609321+08:00",
-    "last_checked_at": "2026-12-25T12:31:33.859817+08:00"
+    "last_checked_at": "2026-12-26T12:29:44.863344+08:00"
   },
   {
     "id": "hw-jobs-paid-video-recording-opportunity-south-africa-at-micro1-3b2f50e62701",
@@ -614,7 +614,7 @@
     "countdown": "待確認",
     "discovery_source": "https://humanswanted.io/projects/in/taiwan",
     "discovered_at": "2026-12-11T09:09:32.609321+08:00",
-    "last_checked_at": "2026-12-25T12:31:33.859817+08:00"
+    "last_checked_at": "2026-12-26T12:29:44.863344+08:00"
   },
   {
     "id": "hw-jobs-photographer-japan-south-korea-only-at-micro1-51811d9587d3",
@@ -633,7 +633,7 @@
     "countdown": "待確認",
     "discovery_source": "https://humanswanted.io/projects/in/taiwan",
     "discovered_at": "2026-12-11T09:09:32.609321+08:00",
-    "last_checked_at": "2026-12-25T12:31:33.859817+08:00"
+    "last_checked_at": "2026-12-26T12:29:44.863344+08:00"
   },
   {
     "id": "hw-jobs-software-engineering-specialist-at-micro1-5640b4536a2b",
@@ -652,7 +652,7 @@
     "countdown": "待確認",
     "discovery_source": "https://humanswanted.io/projects/in/taiwan",
     "discovered_at": "2026-12-11T09:09:32.609321+08:00",
-    "last_checked_at": "2026-12-25T12:31:33.859817+08:00"
+    "last_checked_at": "2026-12-26T12:29:44.863344+08:00"
   },
   {
     "id": "hw-jobs-paid-video-recording-opportunity-india-at-micro1-59e1e0ebc8aa",
@@ -671,7 +671,7 @@
     "countdown": "待確認",
     "discovery_source": "https://humanswanted.io/projects/in/taiwan",
     "discovered_at": "2026-12-11T09:09:32.609321+08:00",
-    "last_checked_at": "2026-12-25T12:31:33.859817+08:00"
+    "last_checked_at": "2026-12-26T12:29:44.863344+08:00"
   },
   {
     "id": "hw-jobs-paid-video-recording-opportunity-spain-at-micro1-7748544b0cea",
@@ -690,7 +690,7 @@
     "countdown": "待確認",
     "discovery_source": "https://humanswanted.io/projects/in/taiwan",
     "discovered_at": "2026-12-11T09:09:32.609321+08:00",
-    "last_checked_at": "2026-12-25T12:31:33.859817+08:00"
+    "last_checked_at": "2026-12-26T12:29:44.863344+08:00"
   },
   {
     "id": "hw-jobs-online-data-analyst-taiwan-at-telus-digital-3c32c8209dec",
@@ -709,7 +709,7 @@
     "countdown": "待確認",
     "discovery_source": "https://humanswanted.io/projects/in/taiwan",
     "discovered_at": "2026-12-12T09:10:52.996636+08:00",
-    "last_checked_at": "2026-12-25T12:31:33.859817+08:00"
+    "last_checked_at": "2026-12-26T12:29:44.863344+08:00"
   },
   {
     "id": "hw-jobs-media-search-analyst-chinese-traditional-taiwan-at-telus-digital-889c38ce8336",
@@ -728,7 +728,7 @@
     "countdown": "待確認",
     "discovery_source": "https://humanswanted.io/projects/in/taiwan",
     "discovered_at": "2026-12-12T09:10:52.996636+08:00",
-    "last_checked_at": "2026-12-25T12:31:33.859817+08:00"
+    "last_checked_at": "2026-12-26T12:29:44.863344+08:00"
   },
   {
     "id": "hw-jobs-traditional-chinese-search-evaluator-taiwan-chinese-at-oneforma-5ce8d6210790",
@@ -747,7 +747,7 @@
     "countdown": "待確認",
     "discovery_source": "https://humanswanted.io/projects/in/taiwan",
     "discovered_at": "2026-12-12T09:10:52.996636+08:00",
-    "last_checked_at": "2026-12-25T12:31:33.859817+08:00"
+    "last_checked_at": "2026-12-26T12:29:44.863344+08:00"
   },
   {
     "id": "hw-jobs-online-shopping-email-collection-part-time-remote-work-from-at-oneforma-061e358f4fa0",
@@ -766,7 +766,7 @@
     "countdown": "待確認",
     "discovery_source": "https://humanswanted.io/projects/in/taiwan",
     "discovered_at": "2026-12-12T09:10:52.996636+08:00",
-    "last_checked_at": "2026-12-25T12:31:33.859817+08:00"
+    "last_checked_at": "2026-12-26T12:29:44.863344+08:00"
   },
   {
     "id": "hw-bs-mandarin-chinese-conversation-video-participant-taiwan-at-your-personal-ai-3d61c702f0f6",
@@ -785,7 +785,7 @@
     "countdown": "待確認",
     "discovery_source": "https://humanswanted.io/projects/in/taiwan",
     "discovered_at": "2026-12-12T09:10:52.996636+08:00",
-    "last_checked_at": "2026-12-25T12:31:33.859817+08:00"
+    "last_checked_at": "2026-12-26T12:29:44.863344+08:00"
   },
   {
     "id": "hw-jobs-english-to-traditional-chinese-taiwan-freelance-game-at-keywords-studios-beaa53ac7541",
@@ -804,7 +804,7 @@
     "countdown": "待確認",
     "discovery_source": "https://humanswanted.io/projects/in/taiwan",
     "discovered_at": "2026-12-12T09:10:52.996636+08:00",
-    "last_checked_at": "2026-12-25T12:31:33.859817+08:00"
+    "last_checked_at": "2026-12-26T12:29:44.863344+08:00"
   },
   {
     "id": "hw-jobs-app-store-and-music-search-evaluator-chinese-traditional-at-oneforma-c519b355f194",
@@ -823,7 +823,7 @@
     "countdown": "待確認",
     "discovery_source": "https://humanswanted.io/projects/in/taiwan",
     "discovered_at": "2026-12-12T09:10:52.996636+08:00",
-    "last_checked_at": "2026-12-25T12:31:33.859817+08:00"
+    "last_checked_at": "2026-12-26T12:29:44.863344+08:00"
   },
   {
     "id": "hw-jobs-local-maps-search-evaluator-chinese-taiwan-at-oneforma-3b2216fcc7a6",
@@ -842,7 +842,7 @@
     "countdown": "待確認",
     "discovery_source": "https://humanswanted.io/projects/in/taiwan",
     "discovered_at": "2026-12-12T09:10:52.996636+08:00",
-    "last_checked_at": "2026-12-25T12:31:33.859817+08:00"
+    "last_checked_at": "2026-12-26T12:29:44.863344+08:00"
   },
   {
     "id": "hw-jobs-full-stack-developer-at-micro1-069f8d2c33d2",
@@ -861,7 +861,7 @@
     "countdown": "待確認",
     "discovery_source": "https://humanswanted.io/projects/in/taiwan",
     "discovered_at": "2026-12-12T09:10:52.996636+08:00",
-    "last_checked_at": "2026-12-25T12:31:33.859817+08:00"
+    "last_checked_at": "2026-12-26T12:29:44.863344+08:00"
   },
   {
     "id": "hw-jobs-legal-expert-local-public-agency-at-micro1-0704637f0b9c",
@@ -880,7 +880,7 @@
     "countdown": "待確認",
     "discovery_source": "https://humanswanted.io/projects/in/taiwan",
     "discovered_at": "2026-12-12T09:10:52.996636+08:00",
-    "last_checked_at": "2026-12-25T12:31:33.859817+08:00"
+    "last_checked_at": "2026-12-26T12:29:44.863344+08:00"
   },
   {
     "id": "hw-jobs-video-data-collector-insta360-x5-or-x6-series-at-micro1-0bc163dfbc3a",
@@ -899,7 +899,7 @@
     "countdown": "待確認",
     "discovery_source": "https://humanswanted.io/projects/in/taiwan",
     "discovered_at": "2026-12-12T09:10:52.996636+08:00",
-    "last_checked_at": "2026-12-25T12:31:33.859817+08:00"
+    "last_checked_at": "2026-12-26T12:29:44.863344+08:00"
   },
   {
     "id": "hw-jobs-frontend-engineer-at-micro1-1c55550bb95e",
@@ -918,7 +918,7 @@
     "countdown": "待確認",
     "discovery_source": "https://humanswanted.io/projects/in/taiwan",
     "discovered_at": "2026-12-12T09:10:52.996636+08:00",
-    "last_checked_at": "2026-12-25T12:31:33.859817+08:00"
+    "last_checked_at": "2026-12-26T12:29:44.863344+08:00"
   },
   {
     "id": "hw-jobs-legal-expert-securities-law-at-micro1-1c851fc1b6fe",
@@ -937,7 +937,7 @@
     "countdown": "待確認",
     "discovery_source": "https://humanswanted.io/projects/in/taiwan",
     "discovered_at": "2026-12-12T09:10:52.996636+08:00",
-    "last_checked_at": "2026-12-25T12:31:33.859817+08:00"
+    "last_checked_at": "2026-12-26T12:29:44.863344+08:00"
   },
   {
     "id": "hw-jobs-delivery-text-message-collection-chinese-traditional-taiwan-at-oneforma-027e656033f7",
@@ -956,7 +956,7 @@
     "countdown": "待確認",
     "discovery_source": "https://humanswanted.io/projects/in/taiwan",
     "discovered_at": "2026-12-13T09:22:23.379201+08:00",
-    "last_checked_at": "2026-12-25T12:31:33.859817+08:00"
+    "last_checked_at": "2026-12-26T12:29:44.863344+08:00"
   },
   {
     "id": "hw-jobs-native-mandarin-for-ai-training-at-lifted-3beb08cd4047",
@@ -975,7 +975,7 @@
     "countdown": "待確認",
     "discovery_source": "https://humanswanted.io/projects/in/taiwan",
     "discovered_at": "2026-12-13T09:22:23.379201+08:00",
-    "last_checked_at": "2026-12-25T12:31:33.859817+08:00"
+    "last_checked_at": "2026-12-26T12:29:44.863344+08:00"
   },
   {
     "id": "hw-jobs-ai-trainer-vietnamese-taiwan-at-prolific-7d995c33bd1c",
@@ -994,7 +994,7 @@
     "countdown": "待確認",
     "discovery_source": "https://humanswanted.io/projects/in/taiwan",
     "discovered_at": "2026-12-13T09:22:23.379201+08:00",
-    "last_checked_at": "2026-12-25T12:31:33.859817+08:00"
+    "last_checked_at": "2026-12-26T12:29:44.863344+08:00"
   },
   {
     "id": "hw-jobs-legal-expert-food-and-drug-law-at-micro1-0eaa640f720f",
@@ -1013,7 +1013,7 @@
     "countdown": "待確認",
     "discovery_source": "https://humanswanted.io/projects/in/taiwan",
     "discovered_at": "2026-12-14T09:13:28.839502+08:00",
-    "last_checked_at": "2026-12-25T12:31:33.859817+08:00"
+    "last_checked_at": "2026-12-26T12:29:44.863344+08:00"
   },
   {
     "id": "hw-jobs-legal-expert-real-estate-law-at-micro1-29108a4367c7",
@@ -1032,7 +1032,7 @@
     "countdown": "待確認",
     "discovery_source": "https://humanswanted.io/projects/in/taiwan",
     "discovered_at": "2026-12-14T09:13:28.839502+08:00",
-    "last_checked_at": "2026-12-25T12:31:33.859817+08:00"
+    "last_checked_at": "2026-12-26T12:29:44.863344+08:00"
   },
   {
     "id": "hw-jobs-localization-study-portuguese-chinese-hindi-speakers-needed-at-utest-0bb2663664a4",
@@ -1051,7 +1051,7 @@
     "countdown": "待確認",
     "discovery_source": "https://humanswanted.io/projects/in/taiwan",
     "discovered_at": "2026-12-15T09:13:54.830758+08:00",
-    "last_checked_at": "2026-12-25T12:31:33.859817+08:00"
+    "last_checked_at": "2026-12-26T12:29:44.863344+08:00"
   },
   {
     "id": "hw-jobs-english-and-literature-education-specialist-at-micro1-52b2f6d6c21f",
@@ -1070,7 +1070,7 @@
     "countdown": "待確認",
     "discovery_source": "https://humanswanted.io/projects/in/taiwan",
     "discovered_at": "2026-12-15T09:13:54.830758+08:00",
-    "last_checked_at": "2026-12-25T12:31:33.859817+08:00"
+    "last_checked_at": "2026-12-26T12:29:44.863344+08:00"
   },
   {
     "id": "hw-jobs-natural-sciences-education-specialist-at-micro1-58853942a6e1",
@@ -1089,7 +1089,7 @@
     "countdown": "待確認",
     "discovery_source": "https://humanswanted.io/projects/in/taiwan",
     "discovered_at": "2026-12-15T09:13:54.830758+08:00",
-    "last_checked_at": "2026-12-25T12:31:33.859817+08:00"
+    "last_checked_at": "2026-12-26T12:29:44.863344+08:00"
   },
   {
     "id": "hw-jobs-band-members-south-africa-at-micro1-1c5e91bf7689",
@@ -1108,7 +1108,7 @@
     "countdown": "待確認",
     "discovery_source": "https://humanswanted.io/projects/in/taiwan",
     "discovered_at": "2026-12-16T08:55:44.087601+08:00",
-    "last_checked_at": "2026-12-25T12:31:33.859817+08:00"
+    "last_checked_at": "2026-12-26T12:29:44.863344+08:00"
   },
   {
     "id": "hw-jobs-cdi-specialist-at-micro1-36d233e9ab80",
@@ -1127,7 +1127,7 @@
     "countdown": "待確認",
     "discovery_source": "https://humanswanted.io/projects/in/taiwan",
     "discovered_at": "2026-12-16T08:55:44.087601+08:00",
-    "last_checked_at": "2026-12-25T12:31:33.859817+08:00"
+    "last_checked_at": "2026-12-26T12:29:44.863344+08:00"
   },
   {
     "id": "hw-jobs-automotive-design-lead-machined-parts-and-gd-and-t-at-micro1-381400ee8aa1",
@@ -1146,7 +1146,7 @@
     "countdown": "待確認",
     "discovery_source": "https://humanswanted.io/projects/in/taiwan",
     "discovered_at": "2026-12-16T08:55:44.087601+08:00",
-    "last_checked_at": "2026-12-25T12:31:33.859817+08:00"
+    "last_checked_at": "2026-12-26T12:29:44.863344+08:00"
   },
   {
     "id": "hw-chinese-language-labor-and-payroll-hr-compliance-specialist-at-volga-partners-084818b7f0a1",
@@ -1165,7 +1165,7 @@
     "countdown": "待確認",
     "discovery_source": "https://humanswanted.io/projects/in/taiwan",
     "discovered_at": "2026-12-17T08:38:25.746585+08:00",
-    "last_checked_at": "2026-12-25T12:31:33.859817+08:00"
+    "last_checked_at": "2026-12-26T12:29:44.863344+08:00"
   },
   {
     "id": "hw-chinese-language-tax-accounting-and-auditing-specialist-sme-at-volga-partners-41777d71f3bc",
@@ -1184,7 +1184,7 @@
     "countdown": "待確認",
     "discovery_source": "https://humanswanted.io/projects/in/taiwan",
     "discovered_at": "2026-12-17T08:38:25.746585+08:00",
-    "last_checked_at": "2026-12-25T12:31:33.859817+08:00"
+    "last_checked_at": "2026-12-26T12:29:44.863344+08:00"
   },
   {
     "id": "hw-jobs-chinese-language-legal-subject-matter-expert-sme-ai-at-volga-partners-8d4fe7a721e4",
@@ -1203,7 +1203,7 @@
     "countdown": "待確認",
     "discovery_source": "https://humanswanted.io/projects/in/taiwan",
     "discovered_at": "2026-12-17T08:38:25.746585+08:00",
-    "last_checked_at": "2026-12-25T12:31:33.859817+08:00"
+    "last_checked_at": "2026-12-26T12:29:44.863344+08:00"
   },
   {
     "id": "hw-jobs-taiwanese-mandarin-speaker-voice-recording-at-improvarena-5f18b8b9bbaa",
@@ -1222,7 +1222,7 @@
     "countdown": "待確認",
     "discovery_source": "https://humanswanted.io/projects/in/taiwan",
     "discovered_at": "2026-12-18T08:37:21.598153+08:00",
-    "last_checked_at": "2026-12-25T12:31:33.859817+08:00"
+    "last_checked_at": "2026-12-26T12:29:44.863344+08:00"
   },
   {
     "id": "hw-jobs-generalist-at-micro1-cfa33d979f86",
@@ -1241,7 +1241,7 @@
     "countdown": "待確認",
     "discovery_source": "https://humanswanted.io/projects/in/taiwan",
     "discovered_at": "2026-12-18T08:37:21.598153+08:00",
-    "last_checked_at": "2026-12-25T12:31:33.859817+08:00"
+    "last_checked_at": "2026-12-26T12:29:44.863344+08:00"
   },
   {
     "id": "hw-jobs-language-reviewer-at-micro1-1d19d2dee46b",
@@ -1260,7 +1260,7 @@
     "countdown": "待確認",
     "discovery_source": "https://humanswanted.io/projects/in/taiwan",
     "discovered_at": "2026-12-18T08:37:21.598153+08:00",
-    "last_checked_at": "2026-12-25T12:31:33.859817+08:00"
+    "last_checked_at": "2026-12-26T12:29:44.863344+08:00"
   },
   {
     "id": "hw-jobs-ai-video-evaluator-at-micro1-21d6c9ec2344",
@@ -1279,7 +1279,7 @@
     "countdown": "待確認",
     "discovery_source": "https://humanswanted.io/projects/in/taiwan",
     "discovered_at": "2026-12-18T08:37:21.598153+08:00",
-    "last_checked_at": "2026-12-25T12:31:33.859817+08:00"
+    "last_checked_at": "2026-12-26T12:29:44.863344+08:00"
   },
   {
     "id": "hw-jobs-new-us",
@@ -1298,7 +1298,7 @@
     "countdown": "待確認",
     "discovery_source": "https://humanswanted.io/projects/in/taiwan",
     "discovered_at": "2026-12-18T08:37:21.598153+08:00",
-    "last_checked_at": "2026-12-25T12:31:33.859817+08:00"
+    "last_checked_at": "2026-12-26T12:29:44.863344+08:00"
   },
   {
     "id": "hw-jobs-chinese-linguist-ai-training-contributor-taiwan-at-your-personal-ai-3c1f2d4bdeaf",
@@ -1317,7 +1317,7 @@
     "countdown": "待確認",
     "discovery_source": "https://humanswanted.io/projects/in/taiwan",
     "discovered_at": "2026-12-20T08:27:59.865540+08:00",
-    "last_checked_at": "2026-12-25T12:31:33.859817+08:00"
+    "last_checked_at": "2026-12-26T12:29:44.863344+08:00"
   },
   {
     "id": "hw-jobs-voice-recording-specialist-vietnamese-taiwan-project-morava-at-appen-c1d51d0b2eb6",
@@ -1336,6 +1336,6 @@
     "countdown": "待確認",
     "discovery_source": "https://humanswanted.io/projects/in/taiwan",
     "discovered_at": "2026-12-22T08:37:53.087228+08:00",
-    "last_checked_at": "2026-12-25T12:31:33.859817+08:00"
+    "last_checked_at": "2026-12-26T12:29:44.863344+08:00"
   }
 ]
